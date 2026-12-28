@@ -12,7 +12,7 @@ A calm mail and calendar app for Windows and Android, in English and Swedish.
 
 ## Download
 
-Installers will appear under [Releases](https://github.com/KaizensuAB/sumi-releases/releases). None has been published yet.
+Get the latest version under [Releases](https://github.com/KaizensuAB/sumi-releases/releases/latest).
 
 - **Windows:** run the `.exe`. It is not signed with a Windows certificate yet, so Windows may ask first.
 - **Android 8 or later:** open the `.apk` and allow the installation.

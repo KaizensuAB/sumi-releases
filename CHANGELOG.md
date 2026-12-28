@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.14 · 2026-12-28
+
+- When an organizer moves or cancels a meeting, the calendar shows it at once.
+- Reply to a part of a message: mark the words first.
+- Reply to a mailing list, or only to the person who wrote.
+- Search finds André when you type Andre.
+- Sumi tells you when there is a new version.
+- Many fixes for sending, moving and reading mail.
+
 ## 0.9.13 · 2026-12-27
 
 - Mail sorted into your own folders arrives as fast as in the inbox, with a notification.
