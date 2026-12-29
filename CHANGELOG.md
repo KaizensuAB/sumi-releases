@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.9.16 · 2026-12-29
+
+- Many fixes for meetings: your answers reach the organizer, and changed or cancelled days in a series are right.
+- Private meetings stay private in the calendar and in reminders.
+- Quoted text opens with a button that says Show quoted text.
+- On Windows, AI assistants such as Claude can read your mail and calendar if you turn it on. Off by default.
+- Security: a harmful invitation can no longer add hidden details to your calendar.
+- Some newsletters were cut off. They now show in full.
+- Less writing to disk when calendars and contacts are updated.
+
 ## 0.9.15 · 2026-12-29
 
 - Your own message is no longer shown twice when somebody replies from Outlook, Apple Mail or iPhone.
