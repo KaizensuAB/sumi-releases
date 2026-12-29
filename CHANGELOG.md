@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.15 · 2026-12-29
+
+- Your own message is no longer shown twice when somebody replies from Outlook, Apple Mail or iPhone.
+- Faster suggestions in To, a faster month view, and new mail is saved faster.
+
 ## 0.9.14 · 2026-12-28
 
 - When an organizer moves or cancels a meeting, the calendar shows it at once.
