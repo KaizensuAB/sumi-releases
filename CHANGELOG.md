@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.17 · 2026-12-30
+
+- Uses much less memory on Windows when you work in other programs. Notifications come just as fast.
+- AI assistants can suggest things on Windows: archive or move mail, answer an invitation, add an event. Nothing happens until you approve it. Off by default.
+- Private meetings stay private in reminders and when a series moves to another weekday.
+- Old invitations can no longer be answered when the organizer has sent a newer change.
+- The notice that a message could not be sent stays until you have time to read it.
+- The list no longer jumps when new mail arrives while you scroll.
+
 ## 0.9.16 · 2026-12-29
 
 - Many fixes for meetings: your answers reach the organizer, and changed or cancelled days in a series are right.
