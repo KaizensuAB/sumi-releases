@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.18 · 2026-12-31
+
+- Meetings you accepted on one device now show as accepted on your other devices.
+- Choose one signature for new mail and another for replies, for each address.
+- A simpler calendar list: one row for each account. You can also show each address by itself, with its own color.
+- New events are saved in your account's calendar, so they reach your other devices.
+- The Android app has the Sumi icon.
+- Fixed: narrow events in the calendar could show half a line of text.
+
 ## 0.9.17 · 2026-12-30
 
 - Uses much less memory on Windows when you work in other programs. Notifications come just as fast.
